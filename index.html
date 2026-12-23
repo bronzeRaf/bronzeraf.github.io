@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raf | Senior Software Engineer</title>
+<meta name="description" content="Raf, senior software engineer working with Ruby on Rails and Node.js.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f9fc;--card:#fff;--ink:#121826;--muted:#586174;--accent:#4054d6;--line:#dfe3ee;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1422;--card:#182033;--ink:#edf0f8;--muted:#a9b2c7;--accent:#93a2ff;--line:#2b354d;color-scheme:dark}}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:.8rem 1.25rem;display:flex;gap:1.25rem;justify-content:center;flex-wrap:wrap}
+a{color:var(--accent);font-weight:600}nav a{text-decoration:none}
+main{max-width:58rem;margin:auto;padding:0 1.25rem}
+header{padding:5rem 0 4rem}
+h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.08;margin:0 0 1rem;font-weight:800}
+section{border-top:1px solid var(--line);padding:2.5rem 0;scroll-margin-top:4rem}
+.lead{font-size:1.2rem;color:var(--muted);max-width:38rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 1.25rem}
+.card:hover{border-color:var(--accent)}
+.contact a{display:inline-block;margin-right:1.25rem}
+</style>
+</head>
+<body>
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#services">What I do</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<main>
+<header>
+  <h1>Hi, I’m Raf.<br>I build backend systems.</h1>
+  <p class="lead">Senior software engineer with 7+ years of experience, mainly in Ruby on Rails and Node.js.</p>
+  <p class="contact"><a href="#projects">See my projects</a><a href="#contact">Get in touch</a></p>
+</header>
+<section id="about"><h2>About</h2>
+  <p>I take features from design to deployment in remote teams. I’m moving towards AI engineering; my experience there is still limited to a few projects, and I’m building on it.</p>
+  <p>I cofounded INBAVU, a community initiative in Siloé, Cali, offering free educational, cultural and social programs, and I’m a member of the volunteering NGO wheeling2help.</p>
+</section>
+<section id="projects"><h2>Projects</h2><div class="grid">
+  <article class="card"><h3>Project one</h3><p>What it does, the stack, your part.</p><p><a href="https://github.com/bronzeraf/PROJECT">View code</a></p></article>
+  <article class="card"><h3>Project two</h3><p>What it does, the stack, your part.</p><p><a href="https://github.com/bronzeraf/PROJECT">View code</a></p></article>
+</div></section>
+<section id="services"><h2>What I do</h2><div class="grid">
+  <article class="card"><h3>Backend</h3><p>Ruby on Rails, Node.js, asynchronous processing.</p></article>
+  <article class="card"><h3>Full-stack</h3><p>Scalable features, from design to release.</p></article>
+  <article class="card"><h3>Infrastructure</h3><p>AWS, GCP, Docker, Kubernetes.</p></article>
+</div></section>
+<section id="experience"><h2>Experience and education</h2>
+  <p><strong>Job title, Company</strong> (years)<br>One line on what you achieved.</p>
+  <p><strong>MEng, Electrical and Computer Engineering</strong><br>Aristotle University of Thessaloniki</p>
+</section>
+<section id="contact"><h2>Contact</h2>
+  <p class="contact"><a href="mailto:rafael.brouzos@gmail.com">Email me</a><a href="https://github.com/bronzeraf">GitHub</a><a href="https://www.linkedin.com/in/rafail-brouzos-829528162/">LinkedIn</a></p>
+</section>
+</main>
+</body>
+</html>
